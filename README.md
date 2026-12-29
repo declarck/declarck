@@ -1,38 +1,36 @@
-### Hi there 👋, I'm İstemihan!
+### Hi, I'm İstemihan 👋
 
-I am an independent **Solo Game Developer** forging immersive experiences with a foundation built on professional software engineering and over a decade of design expertise.
+**Full-Stack Software Developer** · Ankara, Turkey (UTC+3) · Open to remote roles
 
-My journey is defined by a 20-year passion for video game history and mechanics. After a successful career in **Full-Stack Development** and **UI/UX Design** (working with companies like *Albinasoft* and *Blueberry Consultants*), I made a radical pivot in **late 2025**.
+I have about five years of experience building web and mobile products with React, TypeScript, React Native, Python/Django, and PostgreSQL. My background includes UI/UX design. I work daily with AI coding agents such as Cursor and cloud agents, and I own architecture and code review.
 
-I have returned to my roots in **C#**—a language I first worked with in 2015—to dedicate my full professional capacity to Game Development.
+### Experience
 
----
+- **Beryllium Software** — Full-Stack Engineer (Nov 2025–present): [PanelOkul](https://panelokul.com), a multi-tenant school management and parent communication platform (web + mobile), and [VT Campus](https://vtcampus.com), an online seminar/education platform.
+- **Albinasoft A.Ş.** — Full-Stack Developer & UI/UX Designer (Jan 2023–Sep 2025)
+- **Blueberry Consultants Ltd.** — UI/UX Designer & Frontend Developer (Jan 2022–Jan 2023)
 
-### 🧬 The "Solo Dev" Advantage
+### Tech stack
 
-I don't just write scripts; I architect complete products. My background allows me to handle the entire pipeline:
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-* **Engineering Architecture:** Years of experience with **TypeScript** & **React** at an enterprise level taught me strict typing, modular component design, and state management—principles I now strictly apply to Unity.
-* **UI/UX Mastery:** With **12+ years** of freelance design experience and professional usage of **Figma**, I ensure my games have intuitive, pixel-perfect interfaces, bypassing the common "programmer art" bottleneck.
-* **Social Responsibility:** My volunteering history (AFAD, AHBAP) has trained me in crisis management and disciplined teamwork, ensuring I ship resilient code even under pressure.
+### Links
 
----
+[LinkedIn](https://www.linkedin.com/in/ahmet-istemihan-ozturk/) · [Portfolio](https://panelokul.com)
 
-### 🛠 Tech Stack
+### Education & languages
 
-**Current Engine & Core:**
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-e67e22?style=for-the-badge&logo=blender&logoColor=white)
+B.Sc. Computer Engineering, Ahmet Yesevi University. Turkish (native), English (C1), German (beginner).
 
-**Engineering Background:**
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-**Design Tools:**
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
-
+Side projects include game prototypes in Unity/C#.
